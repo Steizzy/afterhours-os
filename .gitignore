@@ -1,0 +1,16 @@
+node_modules/
+.pnpm-store/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+.private/
+.codex/
+.agents/
+.vscode/
+*.log
+afterhours-backup-*.json
+docs/**/diagram-render.json

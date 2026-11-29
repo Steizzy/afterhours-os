@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1220" viewBox="0 0 1400 1220"><title>AFTERHOURS OS week 8 user and data flow</title><rect width="1400" height="1220" fill="#f8f4fc"/><g font-family="Segoe Print, Comic Sans MS, cursive"><text x="45" y="56" font-size="27" fill="#8150b3">AFTERHOURS // OS</text>
+<text x="45" y="111" font-size="32" fill="#342346">Week 8 — a planner for everyone</text>
+<text x="45" y="147" font-size="15" fill="#bc4e85">User steps + data flow • retrospective summary, created 2026-11-29</text>
+<rect x="325" y="190" width="250" height="90" rx="5" fill="#eff4df"/>
+<polyline points="323.5003052284011,190.62997373758347 445,190.9686075656063 576.3873551450146,191.2779222590746 576.0394082667955,280.33474003236495 450,280.97572395786443 325.9925598276279,278.95302294169227 326.4565810221045,190.75723851065024" fill="none" stroke="#567318" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="450" y="224" font-size="21" fill="#567318" text-anchor="middle">GitHub repository</text>
+<text x="450" y="255" font-size="15" fill="#342346" text-anchor="middle">public source + real commits</text>
+<text x="334" y="178" font-size="14" fill="#567318">NEW / SHARE THE PROJECT</text>
+<rect x="785" y="190" width="270" height="90" rx="5" fill="#eff4df"/>
+<polyline points="785.9076484983823,189.848312310571 914.6,190.5850037667365 1056.1583075400713,190.67482597901244 1053.8002292622348,281.4532103794409 920,281.10684726322387 784.7819530038545,281.28413578205937 785.4700890714163,188.78702329438508" fill="none" stroke="#567318" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="920" y="224" font-size="21" fill="#567318" text-anchor="middle">GitHub Pages</text>
+<text x="920" y="255" font-size="15" fill="#342346" text-anchor="middle">serves static app files</text>
+<text x="794" y="178" font-size="14" fill="#567318">NEW / ONLINE ACCESS</text>
+<polyline points="573.5005087298343,236.05022232586063 784.0866307395448,235.00283952965535" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="773.0262070779625,240.06243845001245 785,235 773.0262070779625,229.93756154998755" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="623" y="219" font-size="15" fill="#567318">publish files</text>
+<polyline points="919.7239749171882,278.8464331833396 921.0025123890966,319.22572354773325 424.73566675290266,318.3511160345986 425.207193498829,399.3011348190723" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="419.93756154998755,388.0262070779625 425,400 430.06243845001245,388.0262070779625" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="510" y="306" font-size="15" fill="#567318">open app files</text>
+<polyline points="275,365 1338,365 1338,1050 275,1050 275,365" fill="none" stroke="#d8cae7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/>
+<text x="300" y="352" font-size="16" fill="#8150b3">ON THIS DEVICE // THE APP RUNS IN THE BROWSER</text>
+<rect x="40" y="410" width="180" height="100" rx="5" fill="#eff4df"/>
+<polyline points="39.17290414761421,411.0000089521054 126.39999999999999,411.15045803582785 220.74820815829943,409.1345165384163 220.81946116235082,509.68375563024716 130,510.8808775643729 39.90922441538853,511.33474943499766 39.13375400595076,410.0035780144406" fill="none" stroke="#567318" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="444" font-size="21" fill="#567318" text-anchor="middle">Any visitor</text>
+<text x="130" y="475" font-size="15" fill="#342346" text-anchor="middle">opens the planner</text>
+<rect x="320" y="410" width="220" height="110" rx="5" fill="#eee4f7"/>
+<polyline points="320.1356887038032,410.5200448203925 425.6,411.39329633717114 539.1315388351826,408.77320291347485 540.2213667718328,520.5113341929443 430,518.9937808162039 319.47417793747695,520.5085951755794 320.95911596410866,410.862008774356" fill="none" stroke="#8150b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="430" y="444" font-size="21" fill="#8150b3" text-anchor="middle">City / overview</text>
+<text x="430" y="475" font-size="15" fill="#342346" text-anchor="middle">choose a district</text>
+<rect x="670" y="410" width="255" height="110" rx="5" fill="#fae8f1"/>
+<polyline points="670.7814706011123,410.17639289501886 792.4,410.63538658206136 923.9422847053233,410.9790423686984 924.7650907143322,519.8796357816922 797.5,519.0385829003242 669.4628057484342,521.3762139332836 670.027576696839,411.4815437728453" fill="none" stroke="#bc4e85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="797.5" y="444" font-size="21" fill="#bc4e85" text-anchor="middle">Missions / planning</text>
+<text x="797.5" y="475" font-size="15" fill="#342346" text-anchor="middle">date-based daily missions</text>
+<text x="679" y="398" font-size="14" fill="#bc4e85">UPDATED / GENERAL-PURPOSE</text>
+<rect x="1070" y="410" width="230" height="110" rx="5" fill="#eee4f7"/>
+<polyline points="1070.3061902112356,411.13888023730317 1180.4,411.16014835408896 1298.6133871730945,409.19821819928393 1300.4532753648018,521.199056225223 1185,518.5379773234195 1070.7848747099213,520.3892496483816 1069.1188403496606,411.3497567464829" fill="none" stroke="#8150b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1185" y="444" font-size="21" fill="#8150b3" text-anchor="middle">Focus timer</text>
+<text x="1185" y="475" font-size="15" fill="#342346" text-anchor="middle">start / pause / reset</text>
+<polyline points="219.36163813847193,461.05219329779607 320.21275605806744,461.7910679393872" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="308.0262070779625,467.06243845001245 320,462 308.0262070779625,456.93756154998755" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="245" y="445" font-size="15" fill="#8150b3">open</text>
+<polyline points="541.4788572806766,462.1543163324959 668.5946002589047,463.44655141278474" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="658.0262070779625,467.06243845001245 670,462 658.0262070779625,456.93756154998755" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="445" font-size="15" fill="#8150b3">plan</text>
+<polyline points="925.189594673314,462.5176743874409 1070.5534297186198,463.49328084429413" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1058.0262070779625,467.06243845001245 1070,462 1058.0262070779625,456.93756154998755" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="969" y="445" font-size="15" fill="#8150b3">focus</text>
+<rect x="670" y="650" width="255" height="105" rx="5" fill="#fae8f1"/>
+<polyline points="669.571150051463,651.3189149386337 792.4,650.0033736175408 924.7003900074402,651.4548550471453 923.7487773714814,755.7012824882759 797.5,754.4547804533294 671.4950791061833,754.7945376226187 669.7938233531518,649.7890964207654" fill="none" stroke="#bc4e85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="797.5" y="684" font-size="21" fill="#bc4e85" text-anchor="middle">Goals / next steps</text>
+<text x="797.5" y="715" font-size="15" fill="#342346" text-anchor="middle">milestones + progress</text>
+<text x="679" y="638" font-size="14" fill="#bc4e85">UPDATED / YOUR OWN GOALS</text>
+<polyline points="798.3435438046434,519.9407246426869 796.7590696384474,650.683413385499" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="791.9375615499875,638.0262070779625 797,650 802.0624384500125,638.0262070779625" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="811" y="590" font-size="15" fill="#8150b3">set goals</text>
+<rect x="555" y="905" width="490" height="100" rx="5" fill="#eee4f7"/>
+<polyline points="554.1287700816191,905.2387617732113 790.2,903.8691223624019 1046.3395448880453,903.7309333794894 1045.7973090788803,1004.373688740597 800,1005.5866632131332 554.0486231295152,1005.208937763101 553.6169844372743,904.6574372687179" fill="none" stroke="#8150b3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="800" y="939" font-size="21" fill="#8150b3" text-anchor="middle">Browser storage</text>
+<text x="800" y="970" font-size="15" fill="#342346" text-anchor="middle">saves / restores this browser’s planner</text>
+<polyline points="796.5481753414721,754.1829641217752 796.0779946761103,903.8565213863535" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="791.9375615499875,893.0262070779625 797,905 802.0624384500125,893.0262070779625" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="830" font-size="15" fill="#8150b3">save + load</text>
+<polyline points="1184.5549404439773,518.8840419251397 1185.0926358236898,564.9302887527413 971.3630673232782,566.0725023367314 968.546773444883,903.6212881478115" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="964.9375615499875,893.0262070779625 970,905 975.0624384500125,893.0262070779625" fill="none" stroke="#8150b3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="989" y="866" font-size="15" fill="#8150b3">timer state</text>
+<rect x="310" y="650" width="300" height="150" rx="5" fill="#fae8f1"/>
+<polyline points="309.98990026697976,651.2537871290715 454,650.4002783037258 611.4774507190928,650.5142357912912 609.7609442315348,799.1896994056598 460,801.2779109239475 310.8488987862826,799.4419010514123 311.03097108636564,649.5310485470253" fill="none" stroke="#bc4e85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="684" font-size="21" fill="#bc4e85" text-anchor="middle">Life dashboard</text>
+<text x="460" y="715" font-size="15" fill="#342346" text-anchor="middle">Health / Work / Play / Family</text>
+<text x="460" y="737.5" font-size="15" fill="#342346" text-anchor="middle">24-hour daily time plan</text>
+<text x="460" y="760" font-size="15" fill="#342346" text-anchor="middle">starts empty</text>
+<text x="319" y="638" font-size="14" fill="#bc4e85">UPDATED / DATE-BASED PLANS</text>
+<rect x="1035" y="650" width="280" height="150" rx="5" fill="#eff4df"/>
+<polyline points="1034.3329298546691,649.5520674237292 1169.4,648.5971906176289 1314.9827104897624,650.4152014357575 1315.2905307751105,798.9507372819123 1175,799.0414971008624 1035.441774195033,799.8988959199744 1033.7437270093913,649.8198468393273" fill="none" stroke="#567318" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1175" y="684" font-size="21" fill="#567318" text-anchor="middle">Weekly summary</text>
+<text x="1175" y="715" font-size="15" fill="#342346" text-anchor="middle">Monday–Sunday totals</text>
+<text x="1175" y="737.5" font-size="15" fill="#342346" text-anchor="middle">from seven daily plans</text>
+<text x="1175" y="760" font-size="15" fill="#342346" text-anchor="middle">edit each day separately</text>
+<text x="1044" y="638" font-size="14" fill="#567318">NEW / TIME OVERVIEW</text>
+<polyline points="424.1658285738275,519.0808403196655 423.68325261873343,650.426763053018" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="419.93756154998755,638.0262070779625 425,650 430.06243845001245,638.0262070779625" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="438" y="594" font-size="15" fill="#567318">allocate time</text>
+<polyline points="459.6066320739252,800.6652664603504 460.13339910871974,957.038820252539 554.451984423656,955.5022083865489" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="543.0262070779625,961.0624384500125 555,956 543.0262070779625,950.9375615499875" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="469" y="879" font-size="15" fill="#567318">save</text>
+<polyline points="610.6163527272253,689.0402864741815 639.094771568009,687.8257435282346 641.2714790398122,592.7482221239471 1174.3692371788757,592.7692653640496 1174.0429735814887,651.2569840805405" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1169.9375615499875,638.0262070779625 1175,650 1180.0624384500125,638.0262070779625" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1012" y="580" font-size="15" fill="#567318">sum daily plans</text>
+<rect x="1090" y="905" width="225" height="100" rx="5" fill="#eff4df"/>
+<polyline points="1090.1314416437556,906.1397066007553 1198,905.0488388946042 1313.8353016121944,904.914196149639 1315.8946869817537,1006.0041023355462 1202.5,1005.9479535252079 1089.2548981694295,1004.073533600929 1088.8792308133,905.2322791310643" fill="none" stroke="#567318" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1202.5" y="939" font-size="21" fill="#567318" text-anchor="middle">JSON backup</text>
+<text x="1202.5" y="970" font-size="15" fill="#342346" text-anchor="middle">download / restore</text>
+<text x="1099" y="893" font-size="14" fill="#567318">NEW / PORTABLE COPY</text>
+<polyline points="1045.9153557980505,957.3848978341022 1090.9778977541616,955.5275541935245" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1078.0262070779625,962.0624384500125 1090,957 1078.0262070779625,951.9375615499875" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1199.603330565199,1004.1768092986554 1200.633882501225,1028.6631980874404 1001.3702556113109,1026.8860593011539 1000.9986744916527,1004.7221812052755" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1005.0624384500125,1016.9737929220375 1000,1005 994.9375615499875,1016.9737929220375" fill="none" stroke="#567318" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="315" y="848" font-size="15" fill="#567318">Also new: double-click HTML. No local server to start.</text>
+<text x="45" y="1104" font-size="18" fill="#bc4e85">Changed: generalized the same planner and added public access so anyone can use it.</text>
+<text x="45" y="1143" font-size="15" fill="#342346">Purple = retained • Pink = revised • Green / NEW = added since Week 7.</text>
+<text x="45" y="1180" font-size="15" fill="#342346">Visitor entries stay local. Site hosting delivers files; it does not receive planner entries.</text></g></svg>

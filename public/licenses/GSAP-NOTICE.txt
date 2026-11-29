@@ -1,0 +1,4 @@
+GSAP
+Copyright (c) 2008-2026, GreenSock. All rights reserved.
+Standard "no charge" license: https://gsap.com/standard-license
+Source: the installed GSAP package metadata and README.

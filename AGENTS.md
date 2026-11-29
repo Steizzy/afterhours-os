@@ -1,0 +1,11 @@
+# AFTERHOURS // OS — public project instructions
+
+This is a universal daily planner for anyone. The repository, public site, source, assets, screenshots, documentation, and history must contain no original owner's name, email, photos, personal interests, vehicles, hardware selections, destinations, school, classes, or degree pathway. The latest privacy instruction supersedes all earlier personal-version preservation instructions. Do not restore deleted personal content or import old browser storage.
+
+Keep the AFTERHOURS // OS brand, generic illustrated neon city, dark plum/purple/pink/lime visual identity, futuristic typography, parallax, and accessible district controls. Health, Work, Play, and Family are universal areas. All user records start empty and remain browser-local. Each local calendar date has its own 24-hour plan and tasks; weekly summaries total Monday through Sunday. Goals are ongoing. Support focus/break timing, JSON backup/import, reduced motion, and optional local audio selected by each visitor. No preloaded personal soundtrack, accounts, backend, or paid services.
+
+Before continuing, read docs/HANDOFF.md and the latest dated progress entry when present. Inspect the real source. Run meaningful behavior tests and production build checks after relevant edits. Review desktop and mobile layouts. Never claim checks that were not performed.
+
+The ready-to-open index.html and OPEN-AFTERHOURS.html are generated, self-contained applications. Edit src/ and app.html, then run pnpm build. No local server is required to use the finished app. GitHub Pages serves the committed main-branch root index.html as static files. Keep both compiled HTML copies current when changing the source.
+
+Publish only the sanitized universal project. Use a project-role Git author identity with a non-personal no-reply address; never the account holder's personal email. Keep dependencies, caches, build output, secrets, private files and machine-specific paths out of Git. Preserve third-party license notices. Maintain dated cumulative architecture/wireframe snapshots and real commit history; do not backdate or fabricate course-week work. Keep a current handoff and record available account usage checkpoints without claiming per-project token totals.
