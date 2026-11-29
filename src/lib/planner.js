@@ -11,7 +11,7 @@ export const totalHours = hours => AREAS.reduce((sum, area) => sum + hours[area]
 export function allocate(state, key, area, value) {
   const hours = hoursFor(state, key);
   const available = 24 - totalHours(hours) + hours[area];
-  const next = Math.round(Math.max(0, Math.min(available, Number(value) || 0)) * 4) / 4;
+  const next = Math.min(available, Math.round(Math.max(0, Number(value) || 0) * 4) / 4);
   return { ...state, days: { ...state.days, [key]: { ...hours, [area]: next } } };
 }
 export function weeklyHours(state, key) { return weekDates(key).reduce((sum, day) => { const hours = hoursFor(state, day); AREAS.forEach(area => sum[area] += hours[area]); return sum; }, emptyHours()); }

@@ -12,6 +12,7 @@ The app has a city overview, date-based 24-hour time planning, Monday–Sunday t
 
 - Double-click `index.html` or `OPEN-AFTERHOURS.html` in Edge. No local server is needed. Both are generated portable builds with embedded artwork and fonts.
 - Developer prerequisites: Node.js 24 and pnpm 11.25.0. Install with `pnpm install --frozen-lockfile`.
+- Generated dependency/install caches are intentionally removed from the delivered folder after release checks. Reinstall before rebuilding; they are not needed to open the finished HTML.
 - Run tests: `pnpm test` (or `node --test tests/*.test.js`).
 - Build: `pnpm build` (or `node scripts/build.mjs`). Edit `src/` and `app.html`, then regenerate both root HTML files. Never edit the compiled files by hand.
 - Diagrams: `node scripts/diagrams.mjs`, then `./scripts/render-diagrams.ps1` on Windows to render PNG copies. The SVGs are already usable independently.
@@ -24,16 +25,18 @@ When asked for weekly progression, start from: “Draw a wireframe diagram of th
 
 ## Verification so far
 
-11 behavior tests passed; a portable production build passed. Edge successfully opened the double-click HTML, displayed desktop/tablet layouts, updated allocations, summed weekly hours, saved/completed/deleted a mission, continued a running timer after refresh, and derived goal completion from a milestone. Temporary test data was removed afterward. A full narrow-phone interaction pass and local audio-file playback have not yet been verified. No claim is made that all browsers handle file-URL persistence identically; the app supports backup and session-only fallback.
+13 automated checks passed; the portable production build and a post-build portable-file check passed. Edge successfully opened the double-click HTML, displayed desktop/tablet layouts, updated allocations, summed weekly hours, saved/completed/deleted a mission, continued a running timer after refresh, and derived goal completion from a milestone. Temporary test data was removed afterward. The hosted city/dashboard and a full-page 390-CSS-pixel phone capture were visually reviewed. Local audio-file playback has not been manually auditioned. No claim is made that all browsers handle file-URL persistence identically; the app supports backup and session-only fallback.
 
 The original personal assets, source, records, screenshots, compiled output and unpushed import history were removed. City illustration non-pixel metadata was stripped. Publication must use only the sanitized fresh history. Check owned text/assets, generated HTML, Git author metadata and all reachable history before pushing; preserve third-party license credits.
 
 ## Publication status
 
-GitHub creation and publication are authorized. A public repository named `afterhours-os` has been created. No files have been uploaded at this checkpoint. Use a project-role author and a generic no-reply address, not a personal name/email. GitHub Pages should serve the main branch root as static files; the committed index already runs without a server. Record the verified live URL and deployment outcome in a release entry once complete.
+The public repository `afterhours-os` was created and uploaded. GitHub Pages serves the main branch root as static files. The initial release (`76e4d63`) passed both GitHub validation and Pages deployment; its public HTTPS page returned 200 and was opened in Edge. The repository and Pages addresses are available from the local Git remote and the repository's Pages settings, keeping account handles out of the project documents. The current branch tracks origin/main. See RELEASE.md in the latest progress folder for verification and limits.
+
+For later changes: run tests and build, review the diff/privacy, commit, and push main. The root compiled index is the live application. GitHub validates source/build consistency and deploys the branch's static files; check the latest Actions results after each push. Never backdate commits or reintroduce the removed history. Use the existing local project-role identity and generic no-reply email.
 
 ## Usage and remaining work
 
 AI contributions are recorded in the milestone snapshot. Account-wide usage was available at that checkpoint; no project-specific token total or cost is available. Do not fabricate consumption, backdated work, or monitoring.
 
-Remaining: final folder/history audit; responsive phone check; fresh sanitized Git initialization; public repository and Pages setup; verify deployment and update this handoff. The old local development server was stopped and is not required.
+The requested public-only conversion, diagrams, portable opening path, repository setup and initial publication are complete. Follow-up source/record refinements must also pass CI and deployment before being reported as live. The old local development server was stopped and is not required. Account usage was checked before handoff; see the release entry. No permanent chat memory or background monitoring is claimed.

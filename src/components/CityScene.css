@@ -28,9 +28,10 @@
 }
 
 .city-scene--immersive .city-scene__city { scale: 1.12; filter: saturate(0.98) brightness(0.85) contrast(1.06); }
-.city-scene[data-district="atlas"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #66c7ee55 0%, transparent 55%); }
-.city-scene[data-district="garage"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #e655ab55 0%, transparent 55%); }
-.city-scene[data-district="foundry"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #ab70ff66 0%, transparent 55%); }
+.city-scene[data-district="family"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #66c7ee55 0%, transparent 55%); }
+.city-scene[data-district="work"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #e655ab55 0%, transparent 55%); }
+.city-scene[data-district="health"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #ab70ff66 0%, transparent 55%); }
+.city-scene[data-district="play"] .city-scene__light { background: radial-gradient(ellipse at 78% 55%, #d4ff6a22 0%, transparent 55%); }
 
 .city-scene__light {
   position: absolute;

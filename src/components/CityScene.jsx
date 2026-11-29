@@ -107,7 +107,7 @@ export default function CityScene({ reducedMotion = false, district = 'overview'
         context.stroke();
       }
 
-      const cyan = districtRef.current === 'atlas';
+      const cyan = districtRef.current === 'family';
       for (const mote of motes) {
         mote.y -= mote.speed * delta;
         mote.x += Math.sin(time * 0.0003 + mote.phase) * delta * 2;
