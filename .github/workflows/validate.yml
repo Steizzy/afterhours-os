@@ -15,7 +15,7 @@ jobs:
           node-version: '24'
       - run: npm install --global pnpm@11.25.0
       - run: pnpm install --frozen-lockfile
-      - run: pnpm test
       - run: pnpm build
+      - run: pnpm test
       - name: Verify committed portable files match source
         run: git diff --exit-code -- index.html OPEN-AFTERHOURS.html

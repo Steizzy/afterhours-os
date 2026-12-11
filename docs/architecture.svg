@@ -1,16 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1060" viewBox="0 0 1200 1060"><title>AFTERHOURS OS public application architecture</title><rect width="1200" height="1060" fill="#f8f4fc"/>
-<style>text{font-family:'Segoe Print','Comic Sans MS',cursive;fill:#342346;font-size:17px}.box{fill:#eee4f7;stroke:#8150b3;stroke-width:2.5}.new{fill:#eff4df;stroke:#567318;stroke-width:2.5}.pink{fill:#fae8f1;stroke:#bc4e85;stroke-width:2.5}.arrow{fill:none;stroke:#8150b3;stroke-width:2.5;marker-end:url(#a)}.note{font-size:14px;fill:#8150b3}</style><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#8150b3"/></marker></defs>
-<text x="40" y="50" font-size="29">AFTERHOURS // OS — what connects to what</text><text x="40" y="85" class="note">Current public edition • 2026-11-29 • planner entries never travel to hosting</text>
-<path class="box" d="M40 120 365 121 366 235 41 236Z"/><text x="62" y="158">Source files</text><text x="62" y="191">app.html → src/main.jsx</text><text x="62" y="219">App.jsx + CSS + components</text>
-<path class="new" d="M452 121 785 120 786 235 451 236Z"/><text x="472" y="158">Build: scripts/build.mjs</text><text x="472" y="191">Vite bundles JS / CSS / assets</text><text x="472" y="219">Embeds artwork and fonts</text><path class="arrow" d="M366 177 450 177"/>
-<path class="new" d="M870 120 1157 122 1156 236 869 235Z"/><text x="892" y="157">Portable index.html</text><text x="892" y="192">Also: OPEN-AFTERHOURS</text><text x="892" y="219">Double-click in a browser</text><path class="arrow" d="M786 177 869 177"/>
-<path class="new" d="M450 304 786 305 785 400 451 401Z"/><text x="472" y="341">Public GitHub repository</text><text x="472" y="375">Source + compiled HTML + docs</text><path class="arrow" d="M619 236 619 303"/>
-<path class="new" d="M870 305 1157 304 1156 401 869 400Z"/><text x="892" y="342">GitHub Pages</text><text x="892" y="376">Sends static app files</text><path class="arrow" d="M786 352 869 352"/>
-<path d="M40 462 1157 461 1156 981 41 980Z" fill="none" stroke="#d8cae7" stroke-width="2.5" stroke-dasharray="9 8"/><text x="64" y="448" class="note">INSIDE THE VISITOR'S BROWSER</text>
-<path class="box" d="M397 499 785 500 786 620 396 619Z"/><text x="420" y="538">App.jsx / React state</text><text x="420" y="573">City / Dashboard / Goals views</text><text x="420" y="603">Forms / timer / import confirmation</text><path class="arrow" d="M1012 401 1012 483 591 483 591 499"/>
-<path class="arrow" d="M1012 237 1180 237 1180 431 815 431 815 558 786 558"/>
-<path class="box" d="M65 687 360 688 359 816 64 815Z"/><text x="86" y="726">CityScene / LocalAudio</text><text x="86" y="760">Generic visual atmosphere</text><text x="86" y="794">Visitor's optional local file</text><path class="arrow" d="M397 558 211 558 211 686"/>
-<path class="box" d="M442 687 786 688 785 816 441 815Z"/><text x="464" y="726">lib/planner.js</text><text x="464" y="760">Dates / budget / goal progress</text><text x="464" y="794">Timer / validation / backups</text><path class="arrow" d="M613 620 613 686"/>
-<path class="pink" d="M870 687 1131 688 1130 815 869 816Z"/><text x="891" y="726">localStorage</text><text x="891" y="760">Public planner key only</text><text x="891" y="794">Optional, on this device</text><path class="arrow" d="M786 752 868 752"/>
-<path class="pink" d="M442 867 786 868 785 955 441 954Z"/><text x="465" y="905">JSON file on the visitor's device</text><text x="465" y="937">Backup ↔ validated restore</text><path class="arrow" d="M613 816 613 866"/>
-<text x="42" y="1020" class="note">No application server or database. Static hosting delivers files; browser storage holds each visitor's plan.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050"><title>Current public architecture</title><rect width="1440" height="1050" fill="#faf5ff"/><g font-family="Segoe Print, Comic Sans MS, cursive"><text x="36" y="49" font-size="28" fill="#8050ab">AFTERHOURS // OS</text>
+<text x="36" y="92" font-size="28" fill="#362346">Current public architecture</text>
+<text x="36" y="125" font-size="16" fill="#b2457c">Priority planner · 2026-12-10 · purple retained / pink revised / lime added</text>
+<rect x="40" y="180" width="375" height="126" fill="#eee3f8"/>
+<polyline points="38.9007059385072,179.76470849051358 246.25000000000003,181.055600061992 415.6702418994951,180.75560481457765 416.0501186067938,306.94342438254665 212.5,306.7335974615224 40.77253580646242,305.60929921386264 40.49188738958532,179.5513567605295" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="212" font-size="21" fill="#8050ab">Source / app.html</text>
+<text x="57" y="243" font-size="16" fill="#362346">src/main.jsx mounts App.jsx</text>
+<text x="57" y="267.8" font-size="16" fill="#362346">interface.css + styles.css</text>
+<text x="57" y="292.6" font-size="16" fill="#362346">Original city and licensed fonts</text>
+<rect x="520" y="180" width="365" height="126" fill="#eee3f8"/>
+<polyline points="519.0530742193354,179.81840436957702 720.75,179.32223948101617 885.4789574388317,180.03767444376726 884.5943763962455,306.4840916980915 687.9,306.52916982417423 519.1572348960942,305.2468986549167 519.2256931856859,179.22537182444955" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="537" y="212" font-size="21" fill="#8050ab">scripts/build.mjs</text>
+<text x="537" y="243" font-size="16" fill="#362346">Vite bundles JavaScript and CSS</text>
+<text x="537" y="267.8" font-size="16" fill="#362346">Embeds artwork and fonts</text>
+<text x="537" y="292.6" font-size="16" fill="#362346">Checks the final inline script</text>
+<rect x="990" y="180" width="400" height="126" fill="#f9e6f0"/>
+<polyline points="990.4242535238733,180.22897573827254 1210,180.59523314633185 1390.6834903993567,179.02314198795852 1390.5473916189035,305.6109389101672 1174,305.45026317962925 990.5732600285081,306.9812991364306 989.2945859895993,179.90672719693126" fill="none" stroke="#b2457c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1007" y="212" font-size="21" fill="#b2457c">Portable output</text>
+<text x="1007" y="243" font-size="16" fill="#362346">index.html = OPEN-AFTERHOURS.html</text>
+<text x="1007" y="267.8" font-size="16" fill="#362346">Double-click; no server to start</text>
+<text x="1007" y="292.6" font-size="16" fill="#362346">Also served by GitHub Pages</text>
+<polyline points="415,243 520,243" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="509.1946347717679,248.21958640933477 520,243 509.1946347717679,237.78041359066523" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="444" y="225" font-size="15" fill="#8050ab">build</text>
+<polyline points="885,243 990,243" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="979.1946347717678,248.21958640933477 990,243 979.1946347717678,237.78041359066523" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="915" y="225" font-size="15" fill="#8050ab">embed</text>
+<rect x="520" y="400" width="365" height="120" fill="#f9e6f0"/>
+<polyline points="520.9639988234564,398.92822583281816 720.75,400.29157217517104 886.0535480994515,399.18290748115766 884.526035816514,520.2839681499563 687.9,520.8526963155497 520.4669754427704,521.0562666419689 520.8734515727374,399.50058299750117" fill="none" stroke="#b2457c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="537" y="432" font-size="21" fill="#b2457c">App.jsx → plannerApp.js</text>
+<text x="537" y="463" font-size="13.5" fill="#362346">Stable React boundary + DOM controller</text>
+<text x="537" y="483.925" font-size="13.5" fill="#362346">Owns routes, forms, feedback, cleanup</text>
+<text x="525" y="388" font-size="14" fill="#b2457c">REVISED</text>
+<polyline points="1190,306 1190,355 702,355 702,400" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="696.7804135906653,389.1946347717679 702,400 707.2195864093347,389.1946347717679" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="868" y="341" font-size="15" fill="#8050ab">runs in browser</text>
+<rect x="40" y="625" width="375" height="145" fill="#edf3dd"/>
+<polyline points="39.298439002129456,625.8643087897284 246.25000000000003,624.8378289644317 415.1914052034223,625.5472539178315 414.49659699536704,770.5057011334252 212.5,770.7189494774765 40.98386794770317,770.6685970471094 39.51057076827184,624.9629023447926" fill="none" stroke="#58731b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="657" font-size="21" fill="#58731b">lib/priorities.js</text>
+<text x="57" y="688" font-size="15" fill="#362346">Budgets / dates / repeating</text>
+<text x="57" y="711.25" font-size="15" fill="#362346">missions</text>
+<text x="57" y="734.5" font-size="15" fill="#362346">Timestamp timer / circle physics</text>
+<text x="57" y="757.75" font-size="15" fill="#362346">No browser or network dependency</text>
+<text x="45" y="613" font-size="14" fill="#58731b">NEW MODEL</text>
+<rect x="520" y="625" width="365" height="145" fill="#edf3dd"/>
+<polyline points="519.0997089287265,625.4079651059154 720.75,624.2695351205624 884.0767712928247,624.8951185040153 884.4566969854556,770.9062345515034 687.9,770.4841071181856 520.7883353463785,768.9521665841584 520.0637799501251,625.549621751555" fill="none" stroke="#58731b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="537" y="657" font-size="21" fill="#58731b">lib/storage.js</text>
+<text x="537" y="688" font-size="13.5" fill="#362346">Public-v2 validation and JSON backups</text>
+<text x="537" y="708.925" font-size="13.5" fill="#362346">Optional sanitized public-v1 migration</text>
+<text x="537" y="729.85" font-size="13.5" fill="#362346">Old validator: lib/planner.js</text>
+<text x="525" y="613" font-size="14" fill="#58731b">NEW VALIDATED FORMAT</text>
+<rect x="990" y="625" width="400" height="145" fill="#f9e6f0"/>
+<polyline points="989.692778385986,624.9263332667883 1210,625.4832149112519 1388.993013410593,625.1763918352669 1389.0175753309009,769.3885864491056 1174,770.1724501172419 990.9691204829463,769.2079568790774 990.3312666548561,624.3986681675067" fill="none" stroke="#b2457c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1007" y="657" font-size="21" fill="#b2457c">ui/records.js</text>
+<text x="1007" y="688" font-size="16" fill="#362346">Escaped missions and goal editors</text>
+<text x="1007" y="712.8" font-size="16" fill="#362346">Milestone checklist and progress</text>
+<text x="1007" y="737.6" font-size="16" fill="#362346">No remote data source</text>
+<text x="995" y="613" font-size="14" fill="#b2457c">REVISED RECORD VIEWS</text>
+<polyline points="600,520 600,568 228,568 228,625" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="222.78041359066523,614.1946347717678 228,625 233.21958640933477,614.1946347717678" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="702,520 702,625" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="696.7804135906653,614.1946347717678 702,625 707.2195864093347,614.1946347717678" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="800,520 800,568 1190,568 1190,625" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1184.7804135906651,614.1946347717678 1190,625 1195.2195864093349,614.1946347717678" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="160" y="885" width="430" height="104" fill="#eee3f8"/>
+<polyline points="160.2158912843633,885.684816293877 396.5,884.3074511907098 590.5321622598135,886.0511006850521 589.8492136715674,989.1341780346977 357.8,989.1302291649534 159.7615753726389,987.9972879422351 159.41844514409007,885.4075367219316" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="177" y="917" font-size="21" fill="#8050ab">localStorage on this browser</text>
+<text x="177" y="948" font-size="16" fill="#362346">Only afterhours.public.v2 / public.v1</text>
+<rect x="860" y="885" width="430" height="104" fill="#eee3f8"/>
+<polyline points="860.8696855036401,885.0042596785837 1096.5,883.992417956466 1288.9685943249,883.9648185962182 1289.306146638657,989.6065559087817 1057.8,988.5851588946232 859.5655419327624,988.8632639374413 860.8769965757509,884.6814486449498" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="877" y="917" font-size="21" fill="#8050ab">Downloaded JSON file</text>
+<text x="877" y="948" font-size="16" fill="#362346">Validated restore, visitor</text>
+<text x="877" y="972.8" font-size="16" fill="#362346">confirmation</text>
+<polyline points="615,770 615,818 375,818 375,885" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="369.78041359066526,874.1946347717678 375,885 380.21958640933474,874.1946347717678" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="386" y="802" font-size="15" fill="#8050ab">save / load</text>
+<polyline points="794,770 794,818 1075,818 1075,885" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1069.7804135906651,874.1946347717678 1075,885 1080.2195864093349,874.1946347717678" fill="none" stroke="#8050ab" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="903" y="802" font-size="15" fill="#8050ab">backup / restore</text></g></svg>

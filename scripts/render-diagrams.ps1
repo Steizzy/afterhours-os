@@ -1,6 +1,7 @@
+param([string]$Folder = 'docs/progress/2026-11-29-public-edition')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
-$diagramFolder = Join-Path (Get-Location) 'docs/progress/2026-11-29-public-edition'
+$diagramFolder = Join-Path (Get-Location) $Folder
 $diagrams = Get-Content -LiteralPath (Join-Path $diagramFolder 'diagram-render.json') -Raw | ConvertFrom-Json
 foreach ($diagram in $diagrams) {
   $bitmap = [System.Drawing.Bitmap]::new([int]$diagram.width, [int]$diagram.height)
@@ -30,4 +31,4 @@ foreach ($diagram in $diagrams) {
   $bitmap.Save((Join-Path $diagramFolder ($diagram.name + '.png')), [System.Drawing.Imaging.ImageFormat]::Png)
   $graphics.Dispose(); $bitmap.Dispose()
 }
-Write-Output 'Rendered two diagram PNG files.'
+Write-Output ('Rendered {0} diagram PNG files.' -f @($diagrams).Count)

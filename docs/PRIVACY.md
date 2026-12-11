@@ -4,7 +4,7 @@ The project is a universal planner. All missions, goals and allocations start em
 
 The earlier personal source, artwork, screenshots, development notes, compiled output and unpushed local import history were removed before publication. The replacement Git history starts with the sanitized public edition. Third-party license notices remain intact; their credited authors are not the site's owner.
 
-Application storage uses only `afterhours.public.v1`. The code never reads or migrates older personal-version storage. Existing records in a browser's old storage are outside the project folder and are not published. Export includes only the public planner's state. Local storage is optional; a failure leaves a usable session-only app.
+Application storage uses `afterhours.public.v2`. When it is absent, the code can migrate only the sanitized `afterhours.public.v1` format, leaving that original key untouched. The code never enumerates storage or reads older personal-version keys. Existing records in a browser are outside the project folder and are not published. Export includes only validated public planner state. Local storage is optional; unreadable or unavailable storage leaves a usable session-only app without silently overwriting it. A change in another browser window pauses saving to prevent conflicts.
 
 Backups are plain JSON, not encrypted. Visitors should keep entries general, avoid sensitive information and store downloads privately. Browsers may treat storage for a double-clicked file differently; moving the file or using another browser may create a separate plan. Use Backup and Restore to transfer plans. The hosted site also has a separate storage area from the local file.
 

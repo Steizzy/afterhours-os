@@ -21,7 +21,8 @@ html = html.replace(/<script\b[^>]*src="([^"]+)"[^>]*><\/script>/g, (_, src) => 
   scripts.push(`<script>${code.replaceAll('</script', '<\\/script')}</script>`);
   return '';
 });
-html = html.replace('</body>', `${scripts.join('\n')}</body>`);
+// A callback keeps literal $&, $` and $' in bundled JavaScript intact.
+html = html.replace('</body>', () => `${scripts.join('\n')}</body>`);
 html = html.replace(/<link\b[^>]*rel="stylesheet"[^>]*href="([^"]+)"[^>]*>/g, (_, href) => {
   const file = path.join(root, 'dist', href);
   const css = fs.readFileSync(file, 'utf8').replace(/url\(([^)]+)\)/g, (whole, value) => {
@@ -33,6 +34,9 @@ html = html.replace(/<link\b[^>]*rel="stylesheet"[^>]*href="([^"]+)"[^>]*>/g, (_
 html = html.replace('href="./favicon.svg"', `href="${dataUri('public/favicon.svg')}"`);
 html = html.replace(/[\t ]+\n/g, '\n');
 if (/<script[^>]*src=|<link[^>]*rel="stylesheet"|\.\/assets\/city-night\.png/.test(html)) throw new Error('Portable file still has external application assets.');
+const embeddedScript = html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+if (!embeddedScript) throw new Error('Portable file has no application script.');
+new Function(embeddedScript); // Fail before replacing either ready-to-open copy.
 fs.writeFileSync('OPEN-AFTERHOURS.html', html);
 fs.writeFileSync('index.html', html);
 fs.writeFileSync('dist/index.html', html);

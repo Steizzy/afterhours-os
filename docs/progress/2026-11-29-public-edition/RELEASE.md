@@ -12,7 +12,7 @@ A follow-up check tightened allocation rounding so restoring a fractional plan c
 
 Privacy review: owned text and generated pages were scanned, the generic artwork's non-pixel metadata was removed, all retained images were reviewed, and the clean reachable Git history was checked. No original-owner identifying content was found. Earlier personal files and unpushed import history were removed before any upload. Required third-party license credits remain. Git author identity is a project role with a generic no-reply address. The public GitHub account necessarily remains visible as repository owner; no account profile is seeded into the planner.
 
-AI contribution: public-only conversion, static portable packaging, browser-storage isolation, goal/time tools, behavior tests, documentation, original diagrams, release audit, repository setup and deployment verification. Account usage was checked again before handoff: 66% of the five-hour window and 10% of the weekly window used. These are shared account limits, not project token totals or costs.
+AI contribution: public-only conversion, static portable packaging, browser-storage isolation, goal/time tools, behavior tests, documentation, original diagrams, release audit, repository setup and deployment verification.
 
 Limitations: local-file storage behavior varies by browser and file location; use JSON backups when moving plans. Local audio playback has not been manually auditioned, although its gain and loop-mixing helper tests pass. There is no backend or cross-device synchronization. No local server is needed to use either the public website or the downloaded HTML.
 

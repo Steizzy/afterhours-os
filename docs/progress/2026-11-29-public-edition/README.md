@@ -24,6 +24,6 @@ AI helped translate the requested privacy change into a clean public application
 
 At this snapshot, 11 automated behavior checks passed and the portable production build passed. Edge checks covered opening the local HTML without a server, time allocation, weekly totals, mission creation/completion/deletion, persisted timer countdown after refresh, and goal milestones deriving 100% completion. Temporary test records were removed. Desktop and tablet layouts were visually inspected. Remaining verification and publication results will be appended in a later entry rather than rewriting this snapshot.
 
-The diagrams were created on 2026-11-29 using user-supplied Week 7/Week 8 labels. They do not fabricate historical commit dates. Account-wide usage was available at this milestone (38% of the five-hour window and 6% of the weekly window used); these percentages are not project-specific token totals or costs.
+The diagrams were created on 2026-11-29 using user-supplied Week 7/Week 8 labels. They do not fabricate historical commit dates.
 
 Next steps: finish the release audit, publish the sanitized repository, enable static hosting, and verify the live URL.

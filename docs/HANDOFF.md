@@ -1,42 +1,41 @@
 # AFTERHOURS // OS — current handoff
 
-Updated 2026-11-29. The latest direction is a public-only universal planner. No personal edition or private history is retained in this folder. Read AGENTS.md and the latest progress snapshot before continuing; inspect the actual source and Git state.
+Updated 2026-12-10. This is a public universal planner. Source, assets, documentation and retained history contain no original-owner profile or private records. Read AGENTS.md and the latest progress milestone before continuing.
 
 ## Current application
 
-React, JavaScript, CSS and Vite build a self-contained static app. The original generic neon city and purple/pink/lime identity remain. Health, Work, Play and Family are universal categories. Plans, tasks and goals start empty. `afterhours.public.v1` is the only storage key read; old personal-version data is never imported.
+The priority planner has three setup steps: choose exactly five ranked priorities, describe a current week, then set a desired week and priority targets. There are 63 generic suggestions, custom labels and draggable physics circles. After setup, Home restores the original neon city; Missions owns tasks, goals and focus/break sessions; Schedule owns date-based time plans and summaries. Audio playback is removed.
 
-The app has a city overview, date-based 24-hour time planning, Monday–Sunday totals, daily mission CRUD and carry-forward, ongoing goal CRUD with milestone progress, a timestamp-based focus/break timer, JSON backup/restore, optional locally chosen audio, motion controls and responsive layouts. All entered data stays in the browser; downloaded backups are private files belonging to the visitor.
+Time sliders stop at the remaining budget after other allocations. Work, sleep, commute and essential time are protected, and every workday must fit within 24 hours. Saved daily edits retain their original budgets if the weekly template changes. Weekly totals run Monday through Sunday; monthly totals use the actual calendar month.
 
-## Open and check
+Missions support daily, weekly and monthly cadences with optional repeating per-period checks. Goals stay ongoing and retain due dates, editable milestones and derived progress. Focus/break sessions use timestamps and configurable 1–240 minute durations. Timer controls preserve partly typed missions. The app also supports JSON backup/restore, session-only operation, removal undo, full screen and reduced motion.
 
-- Double-click `index.html` or `OPEN-AFTERHOURS.html` in Edge. No local server is needed. Both are generated portable builds with embedded artwork and fonts.
-- Developer prerequisites: Node.js 24 and pnpm 11.25.0. Install with `pnpm install --frozen-lockfile`.
-- Generated dependency/install caches are intentionally removed from the delivered folder after release checks. Reinstall before rebuilding; they are not needed to open the finished HTML.
-- Run tests: `pnpm test` (or `node --test tests/*.test.js`).
-- Build: `pnpm build` (or `node scripts/build.mjs`). Edit `src/` and `app.html`, then regenerate both root HTML files. Never edit the compiled files by hand.
-- Diagrams: `node scripts/diagrams.mjs`, then `./scripts/render-diagrams.ps1` on Windows to render PNG copies. The SVGs are already usable independently.
+## Source and data
 
-## Documentation and diagrams
+App.jsx owns a stable React boundary and mounts plannerApp.js. The controller owns descendant DOM, navigation, forms, visual effects and cleanup. lib/priorities.js contains pure budget, calendar, recurrence, timer and physics functions. lib/storage.js validates records and backups; ui/records.js renders escaped record editors and milestones. lib/planner.js remains for the previous sanitized public format's validator and calendar helpers.
 
-`docs/progress/2026-11-29-public-edition/` contains the cumulative Week 7 and Week 8 user/data-flow diagrams in SVG and PNG. These are retrospective summaries created on 2026-11-29, not backdated commits. Week 7 describes a planner for myself without personal details. Week 8 generalizes it for everyone. Preserve snapshots and append later release verification as a separate entry.
+Storage uses afterhours.public.v2. Only when it is absent may the sanitized afterhours.public.v1 format migrate. Original public date plans, mission checks, goals and milestone progress are retained. The previous key is left untouched. Never read personal-version storage, enumerate keys or seed visitor records. Unreadable storage stays untouched until explicitly enabling saving. Another window changing storage pauses saving to avoid conflicts.
 
-When asked for weekly progression, start from: “Draw a wireframe diagram of the [name of page] page, showing just what is on the page and where. Use a plain-text (ASCII) drawing or an SVG image.” Include a comparison to the previous milestone, a plain-language explanation and an AI contribution summary. For the weekly system diagram, combine user steps and data flow, retaining the previous components and marking additions and revisions.
+## Open, build and verify
 
-## Verification so far
+Double-click index.html or OPEN-AFTERHOURS.html in a modern browser. These identical generated files embed all code, styles, fonts and city artwork; no local server is needed. app.html is the source entry and is not the standalone application.
 
-13 automated checks passed; the portable production build and a post-build portable-file check passed. Edge successfully opened the double-click HTML, displayed desktop/tablet layouts, updated allocations, summed weekly hours, saved/completed/deleted a mission, continued a running timer after refresh, and derived goal completion from a milestone. Temporary test data was removed afterward. The hosted city/dashboard and a full-page 390-CSS-pixel phone capture were visually reviewed. Local audio-file playback has not been manually auditioned. No claim is made that all browsers handle file-URL persistence identically; the app supports backup and session-only fallback.
+Use Node.js 24 and pnpm 11.25.0. Install from the lockfile with pnpm install --frozen-lockfile. Edit src/ and app.html, run pnpm build, then pnpm test. Regenerate both root HTML files; do not hand-edit compiled output. Dependencies and build caches remain excluded from Git.
 
-The original personal assets, source, records, screenshots, compiled output and unpushed import history were removed. City illustration non-pixel metadata was stripped. Publication must use only the sanitized fresh history. Check owned text/assets, generated HTML, Git author metadata and all reachable history before pushing; preserve third-party license credits.
+The production build and all 24 automated checks passed. Five DOM journeys run against the generated portable application. Coverage includes setup, hard budgets, repeating mission checks, editable milestones, focus draft preservation, public-v1 migration, invalid imports, storage failures, markup escaping and the step-change scroll regression. The build preserves literal dollar sequences in embedded JavaScript and parses the final script before writing either application copy.
 
-## Publication status
+Edge visual review covered desktop priorities, tablet setup/current/desired-week screens, the restored city Home and 393-pixel phone setup. Temporary choices were discarded after session-only testing. Native phone Missions/Schedule checks and a native follow-up of the final scroll fix remain outstanding. Do not describe those as completed.
 
-The public repository `afterhours-os` was created and uploaded. GitHub Pages serves the main branch root as static files. The initial release (`76e4d63`) passed both GitHub validation and Pages deployment; its public HTTPS page returned 200 and was opened in Edge. The repository and Pages addresses are available from the local Git remote and the repository's Pages settings, keeping account handles out of the project documents. The current branch tracks origin/main. See RELEASE.md in the latest progress folder for verification and limits.
+## Progress diagrams
 
-For later changes: run tests and build, review the diff/privacy, commit, and push main. The root compiled index is the live application. GitHub validates source/build consistency and deploys the branch's static files; check the latest Actions results after each push. Never backdate commits or reintroduce the removed history. Use the existing local project-role identity and generic no-reply email.
+The latest milestone is docs/progress/2026-12-10-priority-planner/. It contains the implementation summary, release checks, cumulative user/data flow, architecture and wireframe, in SVG and PNG. Current architecture/wireframe copies are also in docs/.
 
-## Usage and remaining work
+Regenerate current diagrams with node scripts/priority-diagrams.mjs, then ./scripts/render-diagrams.ps1 -Folder docs/progress/2026-12-10-priority-planner. Earlier Week 7/8 diagrams in docs/progress/2026-11-29-public-edition/ are preserved retrospective summaries created on their recorded date. Do not fabricate weekly work or backdate commits.
 
-AI contributions are recorded in the milestone snapshot. Account-wide usage was available at that checkpoint; no project-specific token total or cost is available. Do not fabricate consumption, backdated work, or monitoring.
+Weekly documentation should show what is on each page and where, combine user steps and data flow, retain previous system components, mark additions/revisions, and state what changed and why. Record AI implementation contributions as technical summaries only.
 
-The requested public-only conversion, diagrams, portable opening path, repository setup and initial publication are complete. Follow-up source/record refinements must also pass CI and deployment before being reported as live. The old local development server was stopped and is not required. Account usage was checked before handoff; see the release entry. No permanent chat memory or background monitoring is claimed.
+## Publication
+
+GitHub Pages serves the main branch root index.html as static files. It receives app files, not visitor planner entries. See the repository's Actions for validation and Pages deployment results for the current commit. CI builds before testing and checks that committed portable HTML matches the source.
+
+Before publishing a revision, review owned text, assets, generated HTML, the staged file list and commit author metadata. Use the project-role identity and generic no-reply address. Exclude browser data, private notes, raw conversations, account usage, machine paths, dependencies, caches and secrets. Preserve third-party notices. Available account usage checkpoints belong only in ignored local notes; no project-specific token total is available.

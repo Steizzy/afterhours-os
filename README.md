@@ -1,6 +1,6 @@
 # AFTERHOURS // OS
 
-A universal, browser-local daily planner with a cinematic neon-city interface. Plan time for Health, Work, Play, and Family, organize daily tasks and ongoing goals, and use a focus timer.
+A universal, browser-local planner with a cinematic neon-city interface. Choose your five priorities, compare your current and desired week, and turn available time into missions, ongoing goals and a realistic schedule.
 
 The public edition starts empty. It contains no personal profile, personal photographs, academic history, preselected hobby records, or bundled personal soundtrack. Information entered by a visitor stays in that visitor's browser.
 
@@ -16,8 +16,8 @@ Use Node.js 24 and pnpm 11.25.0.
 
 ```sh
 pnpm install
-pnpm test
 pnpm build
+pnpm test
 ```
 
 Edit the files in `src/`. `app.html` is the development entry. `pnpm build` regenerates the two ready-to-open HTML files and `dist/index.html`; do not manually edit the compiled HTML. A development preview is optional and is not needed to use the finished app.
@@ -26,11 +26,16 @@ Publish the `main` branch's root folder with GitHub Pages. The compiled root `in
 
 ## Features and progress
 
-- Date-based 24-hour plans for Health, Work, Play and Family, with Monday–Sunday totals.
-- Daily missions, explicit carry-forward, ongoing goals and milestone progress.
-- Timestamp-based focus/break timer, optional local audio and reduced motion.
-- Browser-local saving, validated JSON backups and a session-only fallback.
+- Three-step setup: five ranked priorities from 63 suggestions or custom ideas, a current week, and a desired week.
+- Fluid circular choices with drag physics, keyboard support, pause-motion and system reduced-motion support.
+- Distinct Home, Missions and Schedule views; the original illustrated city appears on Home after setup.
+- Protected work/sleep/commute/essential time. Daily and weekly sliders stop at available capacity. Weekly and calendar-month summaries add daily plans.
+- Daily, weekly and monthly missions with optional repeating completion checks, ongoing goals, editable milestones and undo for removal.
+- Configurable 1–240 minute focus/break timer with timestamp-based completion. No audio player or soundtrack.
+- Browser-local saving, validated JSON backups, session-only fallback and protection against conflicting browser windows.
+- Safe migration from the previous public planner, preserving saved days, mission checks and goal milestones.
 - [Week 7 and Week 8 system diagrams](docs/progress/2026-11-29-public-edition/README.md), combining user steps with data flow.
+- [Priority planner milestone and cumulative diagrams](docs/progress/2026-12-10-priority-planner/README.md).
 
 Read [the privacy notes](docs/PRIVACY.md) before adding content. Local-file storage depends on the browser; keep backups, especially before moving the file or clearing browser data.
 
