@@ -28,9 +28,11 @@ Edge visual review covered desktop priorities, tablet setup/current/desired-week
 
 ## Progress diagrams
 
-The latest milestone is docs/progress/2026-12-10-priority-planner/. It contains the implementation summary, release checks, cumulative user/data flow, architecture and wireframe, in SVG and PNG. Current architecture/wireframe copies are also in docs/.
+The latest documentation milestone is docs/progress/2026-12-10-weekly-system/. The complete Week 7–10 index is docs/weekly/README.md. Week 7/8 archives are preserved; Week 9 marks proposed redesign work as PLAN because no separate source snapshot was retained, and Week 10 shows the finished implementation. These are honestly dated retrospective phase summaries, not backdated builds or commits.
 
-Regenerate current diagrams with node scripts/priority-diagrams.mjs, then ./scripts/render-diagrams.ps1 -Folder docs/progress/2026-12-10-priority-planner. Earlier Week 7/8 diagrams in docs/progress/2026-11-29-public-edition/ are preserved retrospective summaries created on their recorded date. Do not fabricate weekly work or backdate commits.
+The latest application milestone is docs/progress/2026-12-10-priority-planner/. It contains the implementation summary, release checks, cumulative user/data flow, architecture and wireframe, in SVG and PNG. Current architecture/wireframe copies are also in docs/.
+
+Regenerate Week 9/10 diagrams with node scripts/weekly-diagrams.mjs, then ./scripts/render-diagrams.ps1 -Folder docs/progress/2026-12-10-weekly-system. Regenerate current architecture/wireframe diagrams with node scripts/priority-diagrams.mjs, then ./scripts/render-diagrams.ps1 -Folder docs/progress/2026-12-10-priority-planner. Earlier Week 7/8 diagrams in docs/progress/2026-11-29-public-edition/ are preserved retrospective summaries created on their recorded date. Do not fabricate weekly work or backdate commits.
 
 Weekly documentation should show what is on each page and where, combine user steps and data flow, retain previous system components, mark additions/revisions, and state what changed and why. Record AI implementation contributions as technical summaries only.
 

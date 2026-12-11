@@ -34,7 +34,7 @@ Publish the `main` branch's root folder with GitHub Pages. The compiled root `in
 - Configurable 1–240 minute focus/break timer with timestamp-based completion. No audio player or soundtrack.
 - Browser-local saving, validated JSON backups, session-only fallback and protection against conflicting browser windows.
 - Safe migration from the previous public planner, preserving saved days, mission checks and goal milestones.
-- [Week 7 and Week 8 system diagrams](docs/progress/2026-11-29-public-edition/README.md), combining user steps with data flow.
+- [Week 7–10 system diagrams](docs/weekly/README.md), combining user steps with data flow and marking the changes in each phase.
 - [Priority planner milestone and cumulative diagrams](docs/progress/2026-12-10-priority-planner/README.md).
 
 Read [the privacy notes](docs/PRIVACY.md) before adding content. Local-file storage depends on the browser; keep backups, especially before moving the file or clearing browser data.
